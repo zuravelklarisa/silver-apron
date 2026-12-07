@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Silver Apron</string>
+
+    <string name="app_title">SILVER APRON</string>
+    <string name="splash_subtitle">PRECISION LANDING TRAINER</string>
+    <string name="loading">LOADING</string>
+
+    <string name="play">PLAY</string>
+    <string name="game_rules">GAME RULES</string>
+    <string name="menu">MENU</string>
+    <string name="back">BACK</string>
+    <string name="fly_again">FLY AGAIN</string>
+    <string name="resume">RESUME</string>
+    <string name="next">NEXT</string>
+    <string name="got_it">GOT IT</string>
+    <string name="replay_coach">RESET COACH MARKS</string>
+
+    <string name="menu_tagline">READ THE RUNWAY. HIT THE MARKER. STOP IN THE BOX.</string>
+    <string name="menu_next_airfield">NEXT AIRFIELD</string>
+    <string name="menu_no_landings">NO LANDINGS LOGGED YET - FLY THE FIRST APPROACH</string>
+    <string name="stat_best">BEST SCORE</string>
+    <string name="stat_landings">LANDINGS</string>
+    <string name="stat_on_target">ON TARGET</string>
+
+    <string name="tile_wind">WIND</string>
+    <string name="tile_slope">SLOPE</string>
+    <string name="tile_grip">GRIP</string>
+    <string name="tile_speed">SPD</string>
+    <string name="tile_alt">ALT</string>
+    <string name="tile_vs">V/S</string>
+    <string name="tile_dist">DIST</string>
+
+    <string name="airfield_1">SILVER APRON NORTH</string>
+    <string name="airfield_2">CEDAR FLATS</string>
+    <string name="airfield_3">HARBOUR POINT</string>
+    <string name="airfield_4">GRANITE PASS</string>
+    <string name="airfield_5">WHITE RIDGE</string>
+
+    <string name="grip_dry">DRY</string>
+    <string name="grip_damp">DAMP</string>
+    <string name="grip_wet">WET</string>
+    <string name="grip_icy">ICY</string>
+
+    <string name="payload_light">LIGHT</string>
+    <string name="payload_medium">MEDIUM</string>
+    <string name="payload_heavy">HEAVY</string>
+
+    <string name="marker_a">A</string>
+    <string name="marker_b">B</string>
+    <string name="marker_c">C</string>
+
+    <string name="hint_brief">TAP A MARKER, PICK A PAYLOAD, THEN FLY THE APPROACH</string>
+    <string name="hint_approach">TAP THROTTLE TO FLY LONGER - TAP ONCE MORE TO SINK</string>
+    <string name="hint_rollout">TAP SPOILERS NOW, THEN TAP BRAKE TO STOP IN THE BOX</string>
+
+    <string name="btn_start_approach">START APPROACH</string>
+    <string name="btn_throttle">THROTTLE</string>
+    <string name="btn_go_around">GO AROUND</string>
+    <string name="btn_spoilers">SPOILERS</string>
+    <string name="btn_brake">BRAKE</string>
+
+    <string name="badge_skid">SKID - EASE OFF</string>
+    <string name="badge_demo">DEMO - NO SCORE</string>
+    <string name="label_stop_box">STOP BOX</string>
+
+    <string name="coach_title_1">INSTRUMENTS</string>
+    <string name="coach_body_1">WIND, SLOPE AND GRIP SET THE NUMBERS. TAP A MARKER TO PICK THE TOUCHDOWN POINT.</string>
+    <string name="coach_title_2">THROTTLE</string>
+    <string name="coach_body_2">TAP THROTTLE TO FLY LONGER AND LAND FURTHER DOWN THE RUNWAY. TAP ONCE MORE TO SINK.</string>
+    <string name="coach_title_3">STOPPING</string>
+    <string name="coach_body_3">TAP SPOILERS JUST AFTER TOUCHDOWN, THEN TAP BRAKE AND EASE OFF TO STOP INSIDE THE BOX.</string>
+
+    <string name="pause_title">APPROACH PAUSED</string>
+    <string name="pause_body">THE AIRCRAFT IS FROZEN. RESUME THE ROUND OR RETURN TO THE MENU.</string>
+
+    <string name="verdict_logged">TOUCHDOWN LOGGED</string>
+    <string name="verdict_long">LONG LANDING</string>
+    <string name="verdict_short">SHORT OF THE MARKER</string>
+    <string name="verdict_overrun">RUNWAY OVERRUN</string>
+    <string name="verdict_stopped_short">STOPPED SHORT</string>
+    <string name="verdict_hard">HARD TOUCHDOWN</string>
+    <string name="verdict_go_around">GO AROUND FLOWN</string>
+    <string name="demo_no_score">DEMO LANDING - NO SCORE RECORDED</string>
+
+    <string name="chip_speed">SPEED</string>
+    <string name="chip_touchdown">TOUCHDOWN</string>
+    <string name="chip_stopping">STOPPING</string>
+    <string name="chip_pass">PASS</string>
+    <string name="chip_miss">MISS</string>
+
+    <string name="chart_touchdown">TOUCHDOWN</string>
+    <string name="chart_braking">BRAKING</string>
+    <string name="chart_target">TARGET</string>
+    <string name="chart_actual">ACTUAL</string>
+
+    <string name="rules_title">GAME RULES</string>
+    <string name="rules_brief_title">THE BRIEF</string>
+    <string name="rules_brief_body">Headwind shortens the ground run, a tailwind stretches it. An uphill slope helps you stop, a downhill one does not. Grip sets how much braking the runway will take. Read all three, then pick the marker you can live with.</string>
+    <string name="rules_approach_title">THE APPROACH</string>
+    <string name="rules_approach_body">Tap THROTTLE to add speed. Speed flattens the descent and carries the touchdown further down the runway. Tap it once more and the aircraft sinks and lands short. Stay inside the speed band shown on the tile. GO AROUND ends the approach safely at any time.</string>
+    <string name="rules_rollout_title">THE ROLLOUT</string>
+    <string name="rules_rollout_body">Spoilers dump the lift, but only if you tap them within the first moments of touchdown. Hold full brake on a wet or icy runway and the wheels skid, grip collapses and the projected stop point runs away from you. Tap the brake off and on to modulate it instead.</string>
+    <string name="rules_stage_title">PASSING A STAGE</string>
+    <string name="rules_stage_body">Three limits must pass together: touchdown speed inside the band, touchdown within 140 metres of your marker, and a full stop inside the painted box. Miss one and the airfield is flown again.</string>
+
+    <string name="state_selected">selected</string>
+    <string name="state_not_selected">not selected</string>
+    <string name="state_throttle_on">throttle on</string>
+    <string name="state_throttle_off">throttle off</string>
+    <string name="state_brake_on">brake on</string>
+    <string name="state_brake_off">brake off</string>
+    <string name="state_spoilers_deployed">spoilers deployed</string>
+    <string name="state_spoilers_ready">spoilers ready</string>
+
+    <string name="cd_logo">silver apron emblem</string>
+    <string name="cd_windsock">windsock on the apron</string>
+    <string name="cd_aircraft">aircraft on approach</string>
+    <string name="cd_marker">touchdown marker board</string>
+    <string name="cd_back_menu">back to menu</string>
+    <string name="cd_pause">pause</string>
+    <string name="cd_spoiler">speedbrake emblem</string>
+    <string name="cd_stamp">airfield stamp</string>
+
+    <string name="fmt_stage_pill">STAGE %1$d / %2$d</string>
+    <string name="fmt_wind_head">%1$d KT H</string>
+    <string name="fmt_wind_tail">%1$d KT T</string>
+    <string name="fmt_slope">%1$+.1f%%</string>
+    <string name="fmt_speed">%1$d KT</string>
+    <string name="fmt_alt">%1$d M</string>
+    <string name="fmt_vs">%1$.1f</string>
+    <string name="fmt_dist">%1$d M</string>
+    <string name="fmt_score">%1$,d</string>
+    <string name="fmt_multiplier">x%1$.2f</string>
+    <string name="fmt_delta">%1$+d M</string>
+    <string name="fmt_percent">%1$d%%</string>
+    <string name="fmt_marker">%1$s %2$d M</string>
+    <string name="fmt_vref">VREF %1$d</string>
+    <string name="fmt_approach">APPROACH %1$02d</string>
+    <string name="fmt_scale">%1$d</string>
+    <string name="fmt_progress_unlocked">STAGE %1$d UNLOCKED - %2$s</string>
+    <string name="fmt_progress_retry">STAGE %1$d RETRY - ALL THREE LIMITS MUST PASS</string>
+    <string name="fmt_coach_step">%1$d / %2$d</string>
+</resources>
